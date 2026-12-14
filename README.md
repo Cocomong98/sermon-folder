@@ -4,8 +4,8 @@ Windows에서 주간 예배를 준비하고 설교 원고를 작성·검색·백
 
 ## 다운로드
 
-- [Windows 설치 파일](https://github.com/Cocomong98/sermon-folder/releases/download/v0.11.1/SermonFolder-Setup.exe)
-- [v0.11.1 시험판 안내 및 MSI](https://github.com/Cocomong98/sermon-folder/releases/tag/v0.11.1)
+- [Windows 설치 파일](https://github.com/Cocomong98/sermon-folder/releases/download/v0.11.3/SermonFolder-Setup.exe)
+- [v0.11.3 릴리스 안내 및 MSI](https://github.com/Cocomong98/sermon-folder/releases/tag/v0.11.3)
 
 설치 후 Windows 시작 메뉴에서 **설교 기록**을 엽니다.
 
@@ -21,4 +21,4 @@ Windows에서 주간 예배를 준비하고 설교 원고를 작성·검색·백
 
 ## 설치 참고
 
-시험판 설치 파일은 코드 서명 전입니다. 보고된 설치 오류 `1603`은 중복 설치가 원인이었으며 해결되었습니다. 공개 이슈에는 실제 원고나 개인 경로가 담긴 로그를 첨부하지 마세요.
+설치 파일은 코드 서명 전입니다. 보고된 설치 오류 `1603`은 중복 설치가 원인이었으며 해결되었습니다. 공개 이슈에는 실제 원고나 개인 경로가 담긴 로그를 첨부하지 마세요.
