@@ -6,7 +6,7 @@
 
 설교노트를 작성하고 설교 일정과 함께 관리하는 Windows 앱입니다.
 
-**[Windows 설치 파일 다운로드](https://github.com/Cocomong98/sermon-folder/releases/download/v0.11.4/SermonFolder-Setup.exe)** · [v0.11.4 릴리스 안내 및 MSI](https://github.com/Cocomong98/sermon-folder/releases/tag/v0.11.4)
+**[Windows 설치 파일 다운로드](https://github.com/Cocomong98/sermon-folder/releases/download/v0.11.5/SermonFolder-Setup.exe)** · [v0.11.5 릴리스 안내 및 MSI](https://github.com/Cocomong98/sermon-folder/releases/tag/v0.11.5)
 
 [빠른 시작](#quick-start) · [주요 화면](#screens)
 
@@ -54,6 +54,8 @@
 
 <details>
 <summary><strong>설치 참고</strong></summary>
+
+v0.11.5부터 새 정식 버전이 있으면 앱에서 안내합니다. **설정 → 업데이트 확인**으로 직접 확인할 수도 있습니다. 이전 버전을 사용 중이면 위 설치 파일로 한 번 업데이트하세요.
 
 설치 파일은 코드 서명 전입니다. 보고된 설치 오류 `1603`은 중복 설치가 원인이었으며 해결되었습니다. 공개 이슈에는 실제 원고나 개인 경로가 담긴 로그를 첨부하지 마세요.
 
